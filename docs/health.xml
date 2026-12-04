@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>TV RSS 稼働状況</title><link>https://sa0kida-cloud.github.io/tv-rss-public/health.xml</link><description>取得・生成・公開の更新異常</description><lastBuildDate>Fri, 04 Dec 2026 03:00:37 GMT</lastBuildDate><item><title>公開 の成功記録が 3 時間以上更新されていません</title><guid isPermaLink="false">stale:公開:2026-12-03T19:00:42.668Z</guid><pubDate>Thu, 03 Dec 2026 22:00:42 GMT</pubDate></item></channel></rss>
+<rss version="2.0"><channel><title>TV RSS 稼働状況</title><link>https://sa0kida-cloud.github.io/tv-rss-public/health.xml</link><description>取得・生成・公開の更新異常</description><lastBuildDate>Fri, 04 Dec 2026 04:01:16 GMT</lastBuildDate></channel></rss>
